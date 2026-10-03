@@ -1,5 +1,3 @@
-# Strikethroo: plan-first AI task management
-
 This project uses [Strikethroo](https://github.com/e0ipso/strikethroo) ([docs](https://strikethroo.canpicasoft.com), [npm](https://www.npmjs.com/package/strikethroo)) for larger pieces of AI-assisted work. You don't ask the assistant to write code straight away. Instead, the work goes through stages you can review:
 
 **plan → (refine) → tasks + blueprint → execute (one commit per phase) → optional code review**
