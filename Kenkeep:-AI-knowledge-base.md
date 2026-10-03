@@ -1,5 +1,3 @@
-# Kenkeep: AI knowledge base
-
 This project uses [kenkeep](https://kenkeep.canpicasoft.com/) ([GitHub](https://github.com/e0ipso/kenkeep), [npm](https://www.npmjs.com/package/kenkeep)) to keep a shared, git-reviewed knowledge base for AI coding assistants. It pulls durable facts out of past AI sessions (conventions, gotchas, things that must not be done, where things live) and stores each one as a markdown note. Every new session automatically starts with an index of those notes.
 
 The repo is currently set up for **Claude Code** (kenkeep 1.18.0).
